@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تقویم محاسبه سن — الماس آبی</title>
+  <!-- فونت Titr (برای پیام تولد) -->
+  <link href="https://v1.fontapi.ir/css/Titr" rel="stylesheet">
+  <!-- jalaali-js: تبدیل شمسی ↔ میلادی -->
+  <script src="https://cdn.jsdelivr.net/npm/jalaali-js@1.2.7/dist/jalaali.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="card1">
+    <!-- بخش ورودی‌ها -->
+    <div>
+      <div class="div1">
+        <label class="label1">DAY</label><br>
+        <input class="input1" placeholder="DD" id="input_day"><br>
+      </div>
+
+      <div class="div1">
+        <label class="label1">MONTH</label><br>
+        <input class="input1" placeholder="MM" id="input_month"><br>
+      </div>
+
+      <div class="div1">
+        <label class="label1">YEAR</label><br>
+        <input class="input1" placeholder="YYYY" id="input_year"><br>
+      </div>
+    </div>
+
+    <!-- خط افقی + دایره -->
+    <div class="line-circle-container">
+      <div class="line"></div>
+      <div class="circle" onclick="show()"></div>
+    </div>
+
+    <!-- نتایج -->
+    <div class="show1">
+      <span class="khat" id="years">--</span> years
+    </div>
+    <div class="show1">
+      <span class="khat" id="months">--</span> months
+    </div>
+    <div class="show1">
+      <span class="khat" id="days">--</span> days
+    </div>
+    <div class="show1">
+      <span class="khat" id="sec">--</span> s
+    </div>
+    <!-- ✨ پیام تولد به‌صورت پویا اینجا اضافه می‌شود -->
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,125 @@
+body {
+  background-color: #fefefe;
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.card1 {
+  background-color: #fff;
+  width: 50%;
+  margin: auto;
+  margin-top: 10%;
+  border-radius: 10px 10px 10px 150px;
+  padding: 50px 20px 20px 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+
+.label1 {
+  font-family: sans-serif;
+  font-weight: bold;
+  color: #6f6f6f;
+  word-spacing: 10px;
+  letter-spacing: 4px;
+  font-size: 14px;
+}
+
+.input1 {
+  margin-top: 10px;
+  font-size: 28px;
+  border-radius: 7px;
+  border: 1px solid #d7d7d7;
+  font-weight: bold;
+  padding: 15px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.div1 {
+  width: 25%;
+  display: inline-block;
+  margin-left: 25px;
+  vertical-align: top;
+}
+
+.line-circle-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 4px;
+  width: 90%;
+  margin-left: 25px;
+}
+
+.line {
+  border-top: 1px solid #d4d4d4;
+  flex-grow: 1;
+  margin-right: 14px;
+}
+
+.circle {
+  width: 80px;
+  height: 80px;
+  background-color: #7e4ff6;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.circle:hover {
+  background-color: #3c1b88;
+}
+
+.circle:active {
+  background-color: #3c1b90;
+  transform: scale(0.9);
+}
+
+.circle::after {
+  content: "↓";
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.show1 {
+  font-family: sans-serif;
+  font-weight: bold;
+  font-size: 30px;
+  font-style: italic;
+  margin-right: 30px;
+  color: #2b2b2b;
+  margin-top: -9px;
+}
+
+.khat {
+  color: #7e4ff6;
+}
+
+/* ✨ انیمیشن‌های پیام تولد */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 215, 0, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 12px rgba(255, 215, 0, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 215, 0, 0);
+  }
+}
